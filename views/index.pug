@@ -1,0 +1,83 @@
+extends layout
+
+block content
+  section#hero
+    .hero-text
+      p.eyebrow Fake E-Commerce Convenience Store.
+      h2 Everyday essentials delivered fast
+      p QuickKart Express is a made-up e-commerce store where customers can order hot coffee, cold drinks, snacks, personal-care items, and basic home essentials from one simple website.
+      p The goal of this lab page is to show Express routes, a shared Pug layout, nested Pug structure, realistic content, images, and custom CSS styling.
+      a.button-link(href="/about") Learn About QuickKart
+    //- Image source: Original SVG illustration created by Ravi Kumar for this lab project no external image URL used.
+    img(src="/img/quickkart-hero.svg" alt="QuickKart Express online convenience store illustration")
+
+  section#intro
+    h2 Why customers use QuickKart
+    p Customers use QuickKart Express when they need small everyday items without making a full grocery trip. The store focuses on fast browsing, clear categories, affordable prices, and simple product information.
+
+  section#products
+    h2 Featured Store Categories
+    p These categories are examples of realistic products that a convenience e-commerce store could sell to students, workers, commuters, and families.
+
+    #product-grid
+      .product-card
+        //- Image source: Original SVG illustration created by Ravi Kumar for this lab project no external image URL used.
+        img(src="/img/coffee.svg" alt="Hot coffee cup illustration")
+        h3 Fresh Coffee
+        p Hot coffee, tea, and warm drinks for morning classes, office breaks, and night-shift customers.
+        ul
+          li Regular roast coffee
+          li French vanilla style drink
+          li Hot chocolate
+        p.price From $1.99
+
+      .product-card
+        //- Image source: Original SVG illustration created by Ravi Kumar for this lab project no external image URL used.
+        img(src="/img/snacks.svg" alt="Snack bag and chocolate bar illustration")
+        h3 Snacks & Candy
+        p Chips, chocolate bars, candy packs, cookies, and quick treats for customers on the go.
+        ul
+          li Party-size chips
+          li Chocolate bars
+          li Sour candy packs
+        p.price From $2.49
+
+      .product-card
+        //- Image source: Original SVG illustration created by Ravi Kumar for this lab project no external image URL used.
+        img(src="/img/drinks.svg" alt="Cold drink bottle illustration")
+        h3 Cold Drinks
+        p Water, pop, juice, iced coffee, sports drinks, and energy drinks kept ready for pickup or delivery.
+        ul
+          li Bottled water
+          li Energy drinks
+          li Fruit juice
+        p.price From $2.29
+
+  section#deals
+    h2 Today's Sample Deals
+    .deal-wrapper
+      article.deal-card
+        h3 Student Study Pack
+        p Includes one coffee, one snack, and one cold drink for long study sessions.
+        p.price $6.99
+      article.deal-card
+        h3 Night Shift Combo
+        p Built for late workers who need caffeine, a quick bite, and something refreshing.
+        p.price $7.49
+      article.deal-card
+        h3 Weekend Movie Box
+        p A simple snack bundle with chips, candy, and drinks for a movie night at home.
+        p.price $12.99
+
+  section#services
+    h2 Customer Services
+    .service-list
+      article
+        h3 Quick Checkout
+        p Customers can add items to a cart quickly and review product details before ordering.
+      article
+        h3 Local Pickup
+        p Orders can be prepared for pickup, helping customers save time during busy days.
+      article
+        h3 Friendly Support
+        p Staff can answer product questions, explain deals, and help customers choose useful items.

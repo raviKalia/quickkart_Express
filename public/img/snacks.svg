@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" role="img" aria-label="Snacks">
+  <rect width="300" height="220" rx="20" fill="#fff7ed"/>
+  <path d="M70 55h92l18 125H52z" fill="#ff7a00"/>
+  <path d="M85 80h65l10 70H75z" fill="#ffd24d"/>
+  <text x="118" y="121" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="#d71920">Chips</text>
+  <rect x="180" y="75" width="55" height="105" rx="8" fill="#d71920"/>
+  <rect x="190" y="92" width="35" height="55" rx="6" fill="#fff"/>
+</svg>

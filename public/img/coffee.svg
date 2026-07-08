@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" role="img" aria-label="Coffee cup">
+  <rect width="300" height="220" rx="20" fill="#fff7ed"/>
+  <path d="M88 70h100l-12 105H100z" fill="#d71920"/>
+  <path d="M100 45h76l10 25H90z" fill="#ff7a00"/>
+  <rect x="105" y="95" width="66" height="42" rx="8" fill="#fff"/>
+  <text x="138" y="123" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#d71920">Coffee</text>
+  <path d="M205 75c30 8 28 50-4 56" fill="none" stroke="#d71920" stroke-width="12" stroke-linecap="round"/>
+</svg>

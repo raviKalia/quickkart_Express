@@ -1,0 +1,26 @@
+doctype html
+html(lang="en")
+  head
+    meta(charset="utf-8")
+    meta(name="viewport", content="width=device-width, initial-scale=1.0")
+    title #{title} | QuickKart Express
+    link(rel="stylesheet", href="/css/styles.css")
+
+  body
+    header#site-header
+      .header-wrapper
+        .brand-area
+          h1 QuickKart Express
+          p.header-tagline A fake online convenience store for snacks, drinks, coffee, and daily essentials.
+        nav(aria-label="Main navigation")
+          ul#nav-links
+            li
+              a(href="/") Home
+            li
+              a(href="/about") About
+
+    main
+      block content
+
+    footer#site-footer
+      p &copy; 2026 QuickKart Express Lab Project. Created by Ravi Kumar. All rights reserved.

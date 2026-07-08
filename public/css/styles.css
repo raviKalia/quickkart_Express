@@ -1,0 +1,232 @@
+*{
+    box-sizing:border-box;
+}
+
+body{
+    font-family:"Trebuchet MS", Arial, sans-serif;
+    background:#f4f7fb;
+    color:#1f2933;
+    margin:0;
+    line-height:1.6;
+}
+
+#site-header{
+    background:linear-gradient(135deg, #154c79, #f47b20);
+    color:white;
+    padding:24px 40px;
+    box-shadow:0 4px 14px rgba(0,0,0,0.18);
+}
+
+.header-wrapper{
+    max-width:1100px;
+    margin:0 auto;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:24px;
+    flex-wrap:wrap;
+}
+
+.brand-area h1{
+    margin:0;
+    font-size:38px;
+    letter-spacing:1px;
+}
+
+.header-tagline{
+    margin:4px 0 0;
+    max-width:520px;
+    font-size:15px;
+}
+
+#nav-links{
+    display:flex;
+    gap:16px;
+    list-style:none;
+    margin:0;
+    padding:0;
+}
+
+#nav-links a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    padding:10px 16px;
+    border:2px solid rgba(255,255,255,0.75);
+    border-radius:999px;
+}
+
+#nav-links a:hover{
+    background:white;
+    color:#154c79;
+}
+
+main{
+    max-width:1100px;
+    margin:0 auto;
+    padding:30px 20px;
+}
+
+#hero,
+#about,
+#intro,
+#mission{
+    background:white;
+    border-radius:22px;
+    box-shadow:0 8px 24px rgba(0,0,0,0.08);
+}
+
+#hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:30px;
+    padding:45px;
+}
+
+.hero-text{
+    max-width:620px;
+}
+
+.eyebrow{
+    color:#f47b20;
+    font-weight:bold;
+    text-transform:uppercase;
+    letter-spacing:1px;
+    margin-bottom:8px;
+}
+
+#hero h2,
+#products h2,
+#about h2,
+#services h2,
+#values h2,
+#deals h2,
+#intro h2,
+#mission h2{
+    font-size:34px;
+    margin:0 0 12px;
+    color:#154c79;
+}
+
+#hero img{
+    width:320px;
+    max-width:100%;
+}
+
+.button-link{
+    display:inline-block;
+    background:#f47b20;
+    color:white;
+    text-decoration:none;
+    padding:12px 20px;
+    border-radius:999px;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+.button-link:hover{
+    background:#d96412;
+}
+
+#intro,
+#mission{
+    padding:28px 34px;
+    margin-top:28px;
+}
+
+#products,
+#services,
+#values,
+#deals{
+    padding:45px 0 10px;
+}
+
+#product-grid,
+.service-list,
+.deal-wrapper{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:22px;
+    margin-top:22px;
+}
+
+.product-card,
+.service-list article,
+.deal-card{
+    background:white;
+    padding:24px;
+    border-radius:18px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    border-top:6px solid #f47b20;
+}
+
+.product-card img{
+    width:100%;
+    height:160px;
+    object-fit:contain;
+    margin-bottom:12px;
+}
+
+.product-card h3,
+.service-list h3,
+.deal-card h3{
+    color:#154c79;
+    margin-bottom:8px;
+}
+
+.product-card ul{
+    padding-left:20px;
+}
+
+.price{
+    color:#0a7a2f;
+    font-weight:bold;
+    font-size:18px;
+}
+
+#about{
+    padding:40px;
+}
+
+.about-content{
+    display:flex;
+    align-items:center;
+    gap:30px;
+}
+
+#about img{
+    width:330px;
+    max-width:100%;
+}
+
+#site-footer{
+    background:#1f2933;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:35px;
+}
+
+#site-footer p{
+    margin:0;
+}
+
+@media(max-width:800px){
+    #hero,
+    .about-content{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    #product-grid,
+    .service-list,
+    .deal-wrapper{
+        grid-template-columns:1fr;
+    }
+
+    .header-wrapper{
+        justify-content:center;
+        text-align:center;
+    }
+}
